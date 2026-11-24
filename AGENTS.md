@@ -1,5 +1,7 @@
 # Native implementation choices
 
+Make graphics natively adaptive across Mac, iPhone and iPad. Use the map window’s current display, native input and runtime capabilities to guide rendering. Reevaluate those choices when the window moves between displays or system conditions change. Keep map content and interactions consistent across devices.
+
 For every feature, use the native technology stack, APIs, and UI controls best suited to the task on each target platform and OS version. When the best choice requires a newer OS, use an availability check and an appropriate native fallback on older supported versions.
 
 When a simpler native implementation has a minor user-visible difference, use it and tell the user what changed. If the difference could materially affect the user's workflow, explain the tradeoff and ask before implementing it.
