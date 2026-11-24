@@ -14,6 +14,10 @@ Before changing code to fix a bug, state the failing case and the expected behav
 
 Apply the fix in the component responsible for that decision. Verify that the change corrects the diagnosed cause and restores the expected behavior in the original case and other affected paths.
 
+# Workspace cleanup
+
+At the end of every round of work, delete the rebuildable junk that round created: scratch and validation copies, one-off build folders, logs, captures, test results, old packaged releases and diagnostic app bundles. Keep source, user data and the folders routine builds reuse: the submodule checkout and the folders the release workflow reuses. Ask before deleting anything that is not clearly generated, and never delete installed apps, published release assets or user data without confirmation.
+
 # Required release pipeline
 
 Review release notes, announcements, tag annotations, commit messages and other public copy for confidential project names, service URLs, features and implementation details before publishing. Describe confidential changes with a neutral maintenance summary.
